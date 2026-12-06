@@ -15,7 +15,7 @@ controle en een kleine footprint; de ESPHome-variant is eenvoudiger te
 onderhouden en integreert direct native met Home Assistant.
 
 ## Hardware
-- **MCU:** ESP32-S3-WROOM-1U-N8R2 (8 MB flash, 2 MB quad-SPI PSRAM)
+- **MCU:** ESP32-S3-WROOM N16R8(V) (16 MB flash, 8 MB octal-SPI PSRAM)
 - **Display:** 4" ILI9488 SPI TFT, 8-pins module inclusief touch (XPT2046) en SD-kaartslot
 
 ## Functies
